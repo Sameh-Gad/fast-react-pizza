@@ -19,10 +19,23 @@ export default function Home() {
     };
 
     return (
-        <section className="relative isolate overflow-hidden rounded-[2rem] bg-stone-900 px-6 py-12 text-white shadow-xl sm:px-12 sm:py-16">
-            <div className="absolute -right-16 -top-20 -z-10 size-72 rounded-full bg-orange-500/20 blur-3xl" />
-            <div className="max-w-2xl">
-                <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-sm font-semibold text-orange-200">
+        <section className="relative isolate flex min-h-[36rem] items-center overflow-hidden rounded-[2rem] bg-stone-950 px-5 py-12 text-white shadow-xl sm:min-h-[38rem] sm:px-12 sm:py-16 lg:min-h-[40rem] lg:px-16">
+            <img
+                src="/hero-pizza.jpg"
+                alt="Fresh basil pizza in front of a glowing wood-fired oven"
+                fetchPriority="high"
+                className="absolute inset-0 z-0 size-full object-cover object-[62%_center]"
+            />
+            <div
+                aria-hidden="true"
+                className="absolute inset-0 z-0 bg-gradient-to-r from-stone-950/75 via-stone-950/35 to-transparent"
+            />
+            <div
+                aria-hidden="true"
+                className="absolute inset-0 z-0 bg-gradient-to-t from-stone-950/25 via-transparent to-transparent"
+            />
+            <div className="relative z-10 max-w-2xl">
+                <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/15 bg-stone-950/45 px-4 py-2 text-sm font-semibold text-orange-200 backdrop-blur-sm">
                     <span aria-hidden="true">✦</span> Hot, fresh & made for you
                 </p>
                 <h1 className="mb-5 text-4xl font-black leading-tight tracking-tight text-white sm:text-6xl">
@@ -37,7 +50,7 @@ export default function Home() {
                     <Button
                         to="/menu"
                         size="lg"
-                        className="shadow-lg shadow-orange-950/20 hover:bg-orange-400 focus-visible:outline-orange-300"
+                        className="whitespace-nowrap shadow-lg shadow-orange-950/20 hover:bg-orange-400 focus-visible:outline-orange-300"
                     >
                         {savedUsername
                             ? `Continue ordering, ${savedUsername}`
@@ -70,7 +83,7 @@ export default function Home() {
                                 variant="darkOutline"
                                 size="lg"
                                 disabled={!username.trim()}
-                                className="px-5"
+                                className="px-5 disabled:border-white/40 disabled:bg-stone-950/70 disabled:text-white/75 disabled:opacity-100"
                             >
                                 Start ordering
                             </Button>
