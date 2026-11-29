@@ -2,8 +2,7 @@
 
 A pizza ordering web application built with React, Redux Toolkit, React Router, and Tailwind CSS. Users can browse the live menu, manage their cart, optionally auto-fill their delivery address using browser geolocation, place an order (with optional priority), and track or upgrade an existing order by ID.
 
-<!-- TODO: Add live demo link after deploying to Vercel -->
-<!-- **Live Demo:** [fast-react-pizza.vercel.app](https://your-deployment-url.vercel.app) -->
+**Live Demo:** [fast-react-pizza-1vd7.vercel.app](https://fast-react-pizza-1vd7.vercel.app/)
 
 ## Project Background
 
