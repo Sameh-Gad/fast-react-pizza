@@ -18,7 +18,7 @@ export default function SearchOrder() {
     return (
         <form
             onSubmit={handleSubmit}
-            className="order-3 w-full sm:order-none sm:w-auto"
+            className="w-full min-w-0 md:order-1 md:w-auto md:flex-none"
         >
             <label htmlFor="order-search" className="sr-only">
                 Search order by ID
@@ -27,6 +27,7 @@ export default function SearchOrder() {
                 id="order-search"
                 type="search"
                 variant="search"
+                className="min-h-11 px-4"
                 placeholder="Search order # (e.g. IIDSAT)"
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
