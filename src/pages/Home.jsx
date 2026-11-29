@@ -28,11 +28,11 @@ export default function Home() {
             />
             <div
                 aria-hidden="true"
-                className="absolute inset-0 z-0 bg-stone-950/80 sm:bg-gradient-to-r sm:from-stone-950/90 sm:via-stone-950/65 sm:to-stone-950/15"
+                className="absolute inset-0 z-0 bg-gradient-to-r from-stone-950/75 via-stone-950/35 to-transparent"
             />
             <div
                 aria-hidden="true"
-                className="absolute inset-0 z-0 bg-gradient-to-t from-stone-950/55 via-transparent to-stone-950/10"
+                className="absolute inset-0 z-0 bg-gradient-to-t from-stone-950/25 via-transparent to-transparent"
             />
             <div className="relative z-10 max-w-2xl">
                 <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/15 bg-stone-950/45 px-4 py-2 text-sm font-semibold text-orange-200 backdrop-blur-sm">
@@ -83,7 +83,7 @@ export default function Home() {
                                 variant="darkOutline"
                                 size="lg"
                                 disabled={!username.trim()}
-                                className="px-5"
+                                className="px-5 disabled:border-white/40 disabled:bg-stone-950/70 disabled:text-white/75 disabled:opacity-100"
                             >
                                 Start ordering
                             </Button>
