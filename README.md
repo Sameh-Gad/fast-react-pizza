@@ -32,15 +32,12 @@ This project is based on Jonas Schmedtmann's React course. The core flow (menu, 
 - **Smoother Checkout & Inline Errors (`src/features/order/CreateOrder.jsx`, `src/pages/Order.jsx`):** Awaits `navigate()` before dispatching `clearCart()` so the cart doesn't flash empty during transition, and surfaces "Make priority" failures inline.
 - **Reusable UI & Formatting Utilities:** Extracted `Input`, `QuantityStepper`, `CartItem`, `SearchOrder`, `formatCurrency`, and `formatCount`.
 
-<!-- TODO: Add lowercase screenshot files under docs/screenshots/ and remove this comment -->
-<!--
 ## Screenshots
 
 ![Home](docs/screenshots/home.png)
 ![Menu](docs/screenshots/menu.png)
 ![Cart](docs/screenshots/cart.png)
 ![Order](docs/screenshots/order.png)
--->
 
 ## Getting Started
 
