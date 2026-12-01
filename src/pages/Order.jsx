@@ -15,7 +15,10 @@ function getCurrentStep(status) {
         .toLowerCase()
         .replace(/[ _]+/g, "-");
 
-    if (normalizedStatus.includes("delivered") || normalizedStatus.includes("time-to-eat")) {
+    if (
+        normalizedStatus.includes("delivered") ||
+        normalizedStatus.includes("time-to-eat")
+    ) {
         return 3;
     }
 
