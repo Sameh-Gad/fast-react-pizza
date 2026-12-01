@@ -57,3 +57,7 @@ npm run lint
 # Format code with Prettier
 npm run format
 ```
+
+## AI-Assisted UI Work
+
+I used v0 to assist with selected UI and page-level refinements. I reviewed and integrated the resulting changes into the project. The commit history preserves the original attribution for tool-authored commits.
