@@ -1,3 +1,6 @@
+**Live demo:** https://fast-react-pizza-1vd7.vercel.app
+**Demo login:** no account needed - the menu opens straight away. At checkout any name, phone and address places a demo order.
+
 # Fast React Pizza
 
 A pizza ordering web application built with React, Redux Toolkit, React Router, and Tailwind CSS. Users can browse the live menu, manage their cart, optionally auto-fill their delivery address using browser geolocation, place an order (with optional priority), and track or upgrade an existing order by ID.
