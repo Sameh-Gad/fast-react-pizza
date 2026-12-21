@@ -24,7 +24,7 @@ function isValidCartItem(item) {
     );
 }
 
-function loadCartFromStorage() {
+export function loadCartFromStorage() {
     try {
         const serializedCart = localStorage.getItem("fast_pizza_cart");
         if (!serializedCart) return [];
