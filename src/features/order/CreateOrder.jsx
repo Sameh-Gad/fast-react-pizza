@@ -98,6 +98,7 @@ export default function CreateOrder({ withPriority, onWithPriorityChange }) {
 
     return (
         <div>
+      <p role="note" className="mb-6 rounded-md bg-yellow-100 px-4 py-3 text-sm text-yellow-900">Demo only — no real order or delivery. Please use fictional details.</p>
             <h3 className="mb-4 text-sm font-bold uppercase tracking-wide text-stone-500">
                 Delivery details
             </h3>
